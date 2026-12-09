@@ -1,0 +1,27 @@
+name: contrast-audit
+description: Audit design-token colors and touch targets against WCAG.
+inputs:
+  tokens:
+    description: Space-separated tokens files or directories to audit.
+    required: true
+  level:
+    description: WCAG level used for pass or fail (AA or AAA).
+    required: false
+    default: AA
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install contrast-audit
+      shell: bash
+      run: python -m pip install "$ACTION_PATH"
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+    - name: Run audit
+      shell: bash
+      run: contrastaudit check $TOKENS --level "$LEVEL" --fail-on-fail
+      env:
+        TOKENS: ${{ inputs.tokens }}
+        LEVEL: ${{ inputs.level }}

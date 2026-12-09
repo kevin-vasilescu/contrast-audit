@@ -1,0 +1,6 @@
+- id: contrastaudit
+  name: contrastaudit
+  description: Check design-token colors and touch targets against WCAG.
+  entry: contrastaudit check --fail-on-fail
+  language: python
+  files: '\.tokens\.json$'

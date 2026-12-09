@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: contrast-audit
+abstract: Audit design-token colors and touch targets against WCAG, get minimal passing fixes, and ship shareable reports in one command.
+authors:
+  - family-names: Vasilescu
+    given-names: Kevin-Ayan-Andrei
+version: 0.1.0
+date-released: 2026-12-09
+license: MIT
+repository-code: https://github.com/kevin-vasilescu/contrast-audit
