@@ -1,0 +1,4 @@
+{
+  "colors": {"w": "#ffffff", "k": "#000000"},
+  "pairs": [{"id": "a", "foreground": "k", "background": "w", "kind": "text", "size_px": 16}]
+}

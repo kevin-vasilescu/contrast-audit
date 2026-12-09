@@ -1,0 +1,5 @@
+{
+  "colors": {"w": "#ffffff", "k": "#000000"},
+  "pairs": [{"id": "a", "foreground": "k", "background": "w"}],
+  "targets": [{"id": "t", "width": 0, "height": 10}]
+}
