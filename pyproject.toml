@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contrast-audit"
+version = "0.1.0"
+description = "Audit design-token colors and touch targets against WCAG, get minimal passing fixes, and ship shareable reports in one command."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Kevin-Ayan-Andrei Vasilescu" }]
+keywords = ["wcag", "accessibility", "contrast", "design-tokens"]
+dependencies = []
+
+[project.scripts]
+contrastaudit = "contrast_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
